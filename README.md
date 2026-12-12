@@ -11,7 +11,9 @@ example.com 2
 other.test 1
 ```
 
-It reads local mbox text only and prints lowercased host counts. It does not send or fetch mail.
+## How it works
+
+mboxhost scans local mbox text for envelope lines, extracts the host after each sender address, lowercases it, and prints a sorted count for each host. The file stays local while the report is produced.
 
 ```
 perl test_mboxhost.pl
@@ -19,4 +21,4 @@ perl test_mboxhost.pl
 
 Core Perl modules only.
 
-What is not built yet is in [ROADMAP.md](ROADMAP.md): RFC 4155 edge cases, escaped From lines, and message-size summaries.
+Further work is tracked in [ROADMAP.md](ROADMAP.md).
